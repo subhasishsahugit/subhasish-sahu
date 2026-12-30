@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101715">
+    <meta name="description" content="Subhasish Sahu — B.Tech CSE Student (2027), building practical systems across backend engineering, data, applied AI, automation, and IoT.">
+    <meta name="author" content="Subhasish Sahu">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Subhasish Sahu — Backend, Data & Applied AI">
+    <meta property="og:description" content="Computer Science & Engineering student at NIST University, building practical software, data, and applied AI projects.">
+    <meta property="og:url" content="https://subhasishsahugit.github.io/subhasish-sahu/">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Subhasish Sahu — Backend, Data & Applied AI">
+    <meta name="twitter:description" content="B.Tech CSE Student (2027) · Backend, Data & Applied AI">
+    <link rel="canonical" href="https://subhasishsahugit.github.io/subhasish-sahu/">
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+    <script>
+      (() => {
+        let theme;
+        try {
+          theme = localStorage.getItem("portfolio-theme");
+        } catch {
+          theme = null;
+        }
+        if (theme !== "light" && theme !== "dark") {
+          theme = "dark";
+        }
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+    <script type="application/ld+json" id="person-schema">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Subhasish Sahu",
+        "jobTitle": "Computer Science & Engineering Student",
+        "email": "mailto:subhasissahu96@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Odisha",
+          "addressCountry": "IN"
+        },
+        "url": "https://subhasishsahugit.github.io/subhasish-sahu/",
+        "sameAs": [
+          "https://github.com/subhasishsahugit",
+          "https://www.linkedin.com/in/subhasish-sahu/",
+          "https://www.credly.com/users/subhasishsahu"
+        ]
+      }
+    </script>
+    <title>Subhasish Sahu — Backend, Data & Applied AI</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav class="nav-shell container" aria-label="Main navigation">
+        <a class="wordmark" href="#home" aria-label="Subhasish Sahu, home">SS<span>.</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open navigation menu">
+          <span></span><span></span>
+        </button>
+        <div class="nav-menu" id="primary-menu">
+          <a href="#work">Work</a>
+          <a href="#experience">Experience</a>
+          <a href="#education">Education</a>
+          <a href="#skills">Skills</a>
+          <a href="#certifications">Certifications</a>
+          <button class="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+            <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+            <span>Light</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero section container" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="status-dot"></span> <span id="profile-location">Odisha, India</span></p>
+          <h1 id="hero-title"><span id="profile-name">Subhasish Sahu</span><br><span class="text-accent">Backend, Data &amp; Applied AI.</span></h1>
+          <p class="hero-headline" id="profile-headline"></p>
+          <p class="hero-lede" id="profile-summary"></p>
+          <p class="hero-availability" id="availability"></p>
+          <p class="relocation-line" id="relocation"></p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">Explore selected work <span aria-hidden="true">↘</span></a>
+            <a class="button button-quiet" href="mailto:subhasissahu96@gmail.com">Get in touch</a>
+            <div class="resume-slot" id="resume-slot" aria-live="polite">
+              <span class="resume-pending">Resume PDF — Upload pending</span>
+            </div>
+          </div>
+          <div class="social-links" id="social-links" aria-label="Profile links"></div>
+        </div>
+        <aside class="hero-aside reveal" aria-label="Recruiter quick view">
+          <div class="aside-topline"><span>QUICK VIEW</span><span>2027</span></div>
+          <p class="aside-intro">Engineering fundamentals, applied across real projects and data workflows.</p>
+          <div class="quick-metrics" id="quick-metrics"></div>
+          <p class="quick-focus" id="quick-focus"></p>
+          <p class="aside-foot">Internships · Jan–Jun 2027<br>Graduate roles · May 2027 onward</p>
+        </aside>
+      </section>
+
+      <div class="container"><div class="rule"></div></div>
+
+      <section class="section container" id="work" aria-labelledby="work-title">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">Selected work</p>
+            <h2 id="work-title">Projects with a purpose<span class="text-accent">.</span></h2>
+          </div>
+          <p class="section-note">Prototype labels are intentional. Each card links to its source.</p>
+        </div>
+        <div class="filter-bar reveal" id="project-filters" role="group" aria-label="Filter projects"></div>
+        <div class="project-grid" id="project-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="section section-tinted" id="experience" aria-labelledby="experience-title">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow">Experience</p>
+              <h2 id="experience-title">Learning by doing<span class="text-accent">.</span></h2>
+            </div>
+            <p class="section-note">Project-integrated internships and applied data work.</p>
+          </div>
+          <div class="timeline" id="experience-list"></div>
+        </div>
+      </section>
+
+      <section class="section container" id="education" aria-labelledby="education-title">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">Education</p>
+            <h2 id="education-title">Strong fundamentals<span class="text-accent">.</span></h2>
+          </div>
+          <p class="section-note">Consistent 80%+ results across academic milestones.</p>
+        </div>
+        <div class="education-grid" id="education-list"></div>
+        <div class="coursework-block reveal">
+          <h3>Core coursework</h3>
+          <div class="tag-list" id="coursework-list"></div>
+        </div>
+      </section>
+
+      <section class="section section-tinted" id="skills" aria-labelledby="skills-title">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow">Toolkit</p>
+              <h2 id="skills-title">Tools for the work<span class="text-accent">.</span></h2>
+            </div>
+            <p class="section-note">Technologies grounded in coursework and repository evidence.</p>
+          </div>
+          <div class="skills-grid" id="skills-grid"></div>
+        </div>
+      </section>
+
+      <section class="section container" id="certifications" aria-labelledby="certifications-title">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">Certifications & training</p>
+            <h2 id="certifications-title">Continuous learning<span class="text-accent">.</span></h2>
+          </div>
+          <a class="text-link" id="credly-link" href="https://www.credly.com/users/subhasishsahu" target="_blank" rel="noopener noreferrer">Verify on Credly ↗</a>
+        </div>
+        <div class="cert-grid" id="certification-list"></div>
+        <button class="button button-quiet certifications-toggle" id="certifications-toggle" type="button" aria-expanded="false">Show all 10</button>
+      </section>
+
+      <section class="section section-tinted optional-section" id="writing-section" aria-labelledby="writing-title" hidden>
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Writing & case studies</p>
+              <h2 id="writing-title">Ideas in practice<span class="text-accent">.</span></h2>
+            </div>
+          </div>
+          <div class="writing-grid" id="writing-list"></div>
+        </div>
+      </section>
+
+      <section class="section container languages-section" aria-labelledby="languages-title">
+        <div>
+          <p class="eyebrow">Beyond code</p>
+          <h2 id="languages-title">Languages & communication</h2>
+        </div>
+        <div class="language-list" id="language-list"></div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="container contact-inner reveal">
+          <p class="eyebrow">Have a role in mind?</p>
+          <h2 id="contact-title">Let’s build something<br>that matters.</h2>
+          <p>Available for 2027 internships and graduate opportunities across software, data, applied AI, QA, cloud, and systems.</p>
+          <div class="contact-actions">
+            <a class="button button-primary" href="mailto:subhasissahu96@gmail.com">Email me ↗</a>
+            <button class="button button-outline" id="copy-email" type="button">Copy email</button>
+          </div>
+          <p class="toast" id="toast" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="wordmark" href="#home" aria-label="Back to top">SS<span>.</span></a>
+        <p>Designed and built with semantic HTML, CSS, and vanilla JavaScript.</p>
+        <p>Last updated <time id="last-updated" datetime="2026-12-30">December 30, 2026</time></p>
+      </div>
+    </footer>
+
+    <dialog class="case-dialog" id="case-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-shell">
+        <button class="dialog-close" type="button" aria-label="Close project case study">×</button>
+        <p class="eyebrow">Project case study</p>
+        <h2 id="dialog-title"></h2>
+        <div class="dialog-content" id="dialog-content"></div>
+      </div>
+    </dialog>
+
+    <div class="load-error" id="load-error" role="alert" hidden>
+      Portfolio details could not load. Please refresh the page or visit the source repositories linked on the GitHub profile.
+    </div>
+    <script src="./script.js" defer></script>
+  </body>
+</html>
