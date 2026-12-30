@@ -1,227 +1,336 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#101715">
-    <meta name="description" content="Subhasish Sahu — B.Tech CSE Student (2027), building practical systems across backend engineering, data, applied AI, automation, and IoT.">
-    <meta name="author" content="Subhasish Sahu">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Subhasish Sahu — Backend, Data & Applied AI">
-    <meta property="og:description" content="Computer Science & Engineering student at NIST University, building practical software, data, and applied AI projects.">
-    <meta property="og:url" content="https://subhasishsahugit.github.io/subhasish-sahu/">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Subhasish Sahu — Backend, Data & Applied AI">
-    <meta name="twitter:description" content="B.Tech CSE Student (2027) · Backend, Data & Applied AI">
-    <link rel="canonical" href="https://subhasishsahugit.github.io/subhasish-sahu/">
-    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="./styles.css">
-    <script>
-      (() => {
-        let theme;
-        try {
-          theme = localStorage.getItem("portfolio-theme");
-        } catch {
-          theme = null;
-        }
-        if (theme !== "light" && theme !== "dark") {
-          theme = "dark";
-        }
-        document.documentElement.dataset.theme = theme;
-      })();
-    </script>
-    <script type="application/ld+json" id="person-schema">
-      {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Subhasish Sahu",
-        "jobTitle": "Computer Science & Engineering Student",
-        "email": "mailto:subhasissahu96@gmail.com",
-        "address": {
-          "@type": "PostalAddress",
-          "addressRegion": "Odisha",
-          "addressCountry": "IN"
-        },
-        "url": "https://subhasishsahugit.github.io/subhasish-sahu/",
-        "sameAs": [
-          "https://github.com/subhasishsahugit",
-          "https://www.linkedin.com/in/subhasish-sahu/",
-          "https://www.credly.com/users/subhasishsahu"
-        ]
-      }
-    </script>
-    <title>Subhasish Sahu — Backend, Data & Applied AI</title>
-  </head>
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header">
-      <nav class="nav-shell container" aria-label="Main navigation">
-        <a class="wordmark" href="#home" aria-label="Subhasish Sahu, home">SS<span>.</span></a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open navigation menu">
-          <span></span><span></span>
-        </button>
-        <div class="nav-menu" id="primary-menu">
-          <a href="#work">Work</a>
-          <a href="#experience">Experience</a>
-          <a href="#education">Education</a>
-          <a href="#skills">Skills</a>
-          <a href="#certifications">Certifications</a>
-          <button class="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
-            <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
-            <span>Light</span>
-          </button>
-        </div>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F6F5F1">
+  <meta name="description" content="Subhasish Sahu is a Computer Science & Engineering student (B.Tech, May 2027) working across backend, data systems, applied AI, and reliability.">
+  <meta name="author" content="Subhasish Sahu">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Subhasish Sahu — Backend, Data Systems, Applied AI">
+  <meta property="og:description" content="Engineering work in systems tooling, data validation, applied ML, web, and embedded projects.">
+  <meta property="og:url" content="https://subhasishsahugit.github.io/subhasish-sahu/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Subhasish Sahu — Engineering Portfolio">
+  <meta name="twitter:description" content="Computer Science & Engineering student (B.Tech, May 2027).">
+  <link rel="canonical" href="https://subhasishsahugit.github.io/subhasish-sahu/">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="sitemap" href="./sitemap.xml" type="application/xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script>
+    try {
+      const saved = localStorage.getItem("portfolio-theme");
+      document.documentElement.dataset.theme = saved === "light" || saved === "dark"
+        ? saved
+        : matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    } catch {
+      document.documentElement.dataset.theme = "light";
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Subhasish Sahu",
+      "jobTitle": "Computer Science & Engineering Student",
+      "email": "mailto:subhasissahu96@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Berhampur",
+        "addressRegion": "Odisha",
+        "addressCountry": "IN"
+      },
+      "url": "https://subhasishsahugit.github.io/subhasish-sahu/",
+      "sameAs": [
+        "https://github.com/subhasissahugit",
+        "https://www.linkedin.com/in/subhasish-sahu",
+        "https://www.credly.com/users/subhasishsahu"
+      ]
+    }
+  </script>
+  <title>Subhasish Sahu — Backend, Data Systems, Applied AI</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="site-name" href="#top">Subhasish Sahu</a>
+      <nav aria-label="Primary navigation">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
       </nav>
-    </header>
-
-    <main id="main">
-      <section class="hero section container" id="home" aria-labelledby="hero-title">
-        <div class="hero-copy reveal">
-          <p class="eyebrow"><span class="status-dot"></span> <span id="profile-location">Odisha, India</span></p>
-          <h1 id="hero-title"><span id="profile-name">Subhasish Sahu</span><br><span class="text-accent">Backend, Data &amp; Applied AI.</span></h1>
-          <p class="hero-headline" id="profile-headline"></p>
-          <p class="hero-lede" id="profile-summary"></p>
-          <p class="hero-availability" id="availability"></p>
-          <p class="relocation-line" id="relocation"></p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#work">Explore selected work <span aria-hidden="true">↘</span></a>
-            <a class="button button-quiet" href="mailto:subhasissahu96@gmail.com">Get in touch</a>
-            <div class="resume-slot" id="resume-slot" aria-live="polite">
-              <span class="resume-pending">Resume PDF — Upload pending</span>
-            </div>
-          </div>
-          <div class="social-links" id="social-links" aria-label="Profile links"></div>
-        </div>
-        <aside class="hero-aside reveal" aria-label="Recruiter quick view">
-          <div class="aside-topline"><span>QUICK VIEW</span><span>2027</span></div>
-          <p class="aside-intro">Engineering fundamentals, applied across real projects and data workflows.</p>
-          <div class="quick-metrics" id="quick-metrics"></div>
-          <p class="quick-focus" id="quick-focus"></p>
-          <p class="aside-foot">Internships · Jan–Jun 2027<br>Graduate roles · May 2027 onward</p>
-        </aside>
-      </section>
-
-      <div class="container"><div class="rule"></div></div>
-
-      <section class="section container" id="work" aria-labelledby="work-title">
-        <div class="section-heading reveal">
-          <div>
-            <p class="eyebrow">Selected work</p>
-            <h2 id="work-title">Projects with a purpose<span class="text-accent">.</span></h2>
-          </div>
-          <p class="section-note">Prototype labels are intentional. Each card links to its source.</p>
-        </div>
-        <div class="filter-bar reveal" id="project-filters" role="group" aria-label="Filter projects"></div>
-        <div class="project-grid" id="project-grid" aria-live="polite"></div>
-      </section>
-
-      <section class="section section-tinted" id="experience" aria-labelledby="experience-title">
-        <div class="container">
-          <div class="section-heading reveal">
-            <div>
-              <p class="eyebrow">Experience</p>
-              <h2 id="experience-title">Learning by doing<span class="text-accent">.</span></h2>
-            </div>
-            <p class="section-note">Project-integrated internships and applied data work.</p>
-          </div>
-          <div class="timeline" id="experience-list"></div>
-        </div>
-      </section>
-
-      <section class="section container" id="education" aria-labelledby="education-title">
-        <div class="section-heading reveal">
-          <div>
-            <p class="eyebrow">Education</p>
-            <h2 id="education-title">Strong fundamentals<span class="text-accent">.</span></h2>
-          </div>
-          <p class="section-note">Consistent 80%+ results across academic milestones.</p>
-        </div>
-        <div class="education-grid" id="education-list"></div>
-        <div class="coursework-block reveal">
-          <h3>Core coursework</h3>
-          <div class="tag-list" id="coursework-list"></div>
-        </div>
-      </section>
-
-      <section class="section section-tinted" id="skills" aria-labelledby="skills-title">
-        <div class="container">
-          <div class="section-heading reveal">
-            <div>
-              <p class="eyebrow">Toolkit</p>
-              <h2 id="skills-title">Tools for the work<span class="text-accent">.</span></h2>
-            </div>
-            <p class="section-note">Technologies grounded in coursework and repository evidence.</p>
-          </div>
-          <div class="skills-grid" id="skills-grid"></div>
-        </div>
-      </section>
-
-      <section class="section container" id="certifications" aria-labelledby="certifications-title">
-        <div class="section-heading reveal">
-          <div>
-            <p class="eyebrow">Certifications & training</p>
-            <h2 id="certifications-title">Continuous learning<span class="text-accent">.</span></h2>
-          </div>
-          <a class="text-link" id="credly-link" href="https://www.credly.com/users/subhasishsahu" target="_blank" rel="noopener noreferrer">Verify on Credly ↗</a>
-        </div>
-        <div class="cert-grid" id="certification-list"></div>
-        <button class="button button-quiet certifications-toggle" id="certifications-toggle" type="button" aria-expanded="false">Show all 10</button>
-      </section>
-
-      <section class="section section-tinted optional-section" id="writing-section" aria-labelledby="writing-title" hidden>
-        <div class="container">
-          <div class="section-heading">
-            <div>
-              <p class="eyebrow">Writing & case studies</p>
-              <h2 id="writing-title">Ideas in practice<span class="text-accent">.</span></h2>
-            </div>
-          </div>
-          <div class="writing-grid" id="writing-list"></div>
-        </div>
-      </section>
-
-      <section class="section container languages-section" aria-labelledby="languages-title">
-        <div>
-          <p class="eyebrow">Beyond code</p>
-          <h2 id="languages-title">Languages & communication</h2>
-        </div>
-        <div class="language-list" id="language-list"></div>
-      </section>
-
-      <section class="contact-section" id="contact" aria-labelledby="contact-title">
-        <div class="container contact-inner reveal">
-          <p class="eyebrow">Have a role in mind?</p>
-          <h2 id="contact-title">Let’s build something<br>that matters.</h2>
-          <p>Available for 2027 internships and graduate opportunities across software, data, applied AI, QA, cloud, and systems.</p>
-          <div class="contact-actions">
-            <a class="button button-primary" href="mailto:subhasissahu96@gmail.com">Email me ↗</a>
-            <button class="button button-outline" id="copy-email" type="button">Copy email</button>
-          </div>
-          <p class="toast" id="toast" role="status" aria-live="polite"></p>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <a class="wordmark" href="#home" aria-label="Back to top">SS<span>.</span></a>
-        <p>Designed and built with semantic HTML, CSS, and vanilla JavaScript.</p>
-        <p>Last updated <time id="last-updated" datetime="2026-12-30">December 30, 2026</time></p>
-      </div>
-    </footer>
-
-    <dialog class="case-dialog" id="case-dialog" aria-labelledby="dialog-title">
-      <div class="dialog-shell">
-        <button class="dialog-close" type="button" aria-label="Close project case study">×</button>
-        <p class="eyebrow">Project case study</p>
-        <h2 id="dialog-title"></h2>
-        <div class="dialog-content" id="dialog-content"></div>
-      </div>
-    </dialog>
-
-    <div class="load-error" id="load-error" role="alert" hidden>
-      Portfolio details could not load. Please refresh the page or visit the source repositories linked on the GitHub profile.
+      <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" data-theme-toggle>Dark</button>
     </div>
-    <script src="./script.js" defer></script>
-  </body>
+  </header>
+
+  <main id="main" class="page">
+    <section class="intro" id="top" aria-labelledby="name">
+      <p class="eyebrow">Berhampur, Odisha, India · Open to relocate</p>
+      <h1 id="name">Subhasish Sahu</h1>
+      <p class="role">Computer Science &amp; Engineering student (B.Tech, May 2027) — Backend, Data Systems, Applied AI &amp; Reliability</p>
+      <p class="summary">I build practical systems across backend software, data analytics and validation, applied machine learning, Windows automation, and embedded projects. I value clear implementation, measured claims, and testable behavior.</p>
+      <p class="availability">Available for Jan–Jun 2027 internships and May 2027+ graduate roles in Software, Data Engineering, Applied AI, QA/SDET, and Cloud/Systems.</p>
+      <ul class="contact-links" aria-label="Contact and profile links">
+        <li><a href="mailto:subhasissahu96@gmail.com">subhasissahu96@gmail.com</a></li>
+        <li><a href="https://github.com/subhasishsahugit" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/subhasish-sahu" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://www.credly.com/users/subhasishsahu" target="_blank" rel="noopener noreferrer">Credly</a></li>
+        <li><a href="./resume.html">Resume · Print / Save as PDF</a></li>
+      </ul>
+      <button class="copy-email" type="button" data-copy-email>Copy email</button>
+      <span class="copy-state" aria-live="polite" data-copy-state></span>
+      <dl class="quick-facts">
+        <div><dt>B.Tech</dt><dd>8.22 / 10.0 CGPA</dd></div>
+        <div><dt>Diploma</dt><dd>81.65%</dd></div>
+        <div><dt>HSC</dt><dd>80.33%</dd></div>
+        <div><dt>Data QA</dt><dd>100+ audio hours · 99%+ benchmark</dd></div>
+      </dl>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="section-head">
+        <p class="section-index">01 / Work</p>
+        <h2 id="projects-heading">Projects &amp; artefacts</h2>
+      </div>
+      <p class="section-intro">Source links and technical notes are included with each entry. Prototype and lab work is labeled as such.</p>
+      <div class="filters" role="group" aria-label="Filter project entries">
+        <button type="button" data-filter="all" aria-pressed="true" disabled>All</button>
+        <button type="button" data-filter="systems" aria-pressed="false" disabled>Systems</button>
+        <button type="button" data-filter="data" aria-pressed="false" disabled>AI &amp; Data</button>
+        <button type="button" data-filter="iot" aria-pressed="false" disabled>IoT / Embedded</button>
+        <button type="button" data-filter="web" aria-pressed="false" disabled>Web</button>
+      </div>
+
+      <article class="project" data-category="systems">
+        <header class="project-header">
+          <p class="project-index">01</p>
+          <div>
+            <h3><a href="https://github.com/subhasishsahugit/windows-app-updater" target="_blank" rel="noopener noreferrer">windows-app-updater</a></h3>
+            <p class="project-kind">CLI / Systems tooling</p>
+          </div>
+          <p class="status">Active · start date not listed</p>
+        </header>
+        <dl class="project-facts">
+          <div><dt>Stack</dt><dd>Shell · PowerShell · winget · Chocolatey</dd></div>
+          <div><dt>Problem</dt><dd>Updates from two Windows package managers are presented separately, making review and selection fragmented.</dd></div>
+          <div><dt>Built</dt><dd>A Bash workflow queries <code>winget upgrade</code> and <code>choco outdated</code>, merges the results, preserves each package’s source, and supports all / exclude / select / dry-run modes.</dd></div>
+          <div><dt>Verified outcome</dt><dd>The Chocolatey bootstrap checks the official MSI SHA-256 and Authenticode signer before installation. The script writes a transcript log.</dd></div>
+        </dl>
+        <p class="source-links"><a href="https://github.com/subhasishsahugit/windows-app-updater/blob/main/update-apps.sh" target="_blank" rel="noopener noreferrer">Updater source</a><a href="https://github.com/subhasishsahugit/windows-app-updater/blob/main/install-choco.ps1" target="_blank" rel="noopener noreferrer">Verified installer</a></p>
+      </article>
+
+      <article class="project" data-category="data">
+        <header class="project-header">
+          <p class="project-index">02</p>
+          <div>
+            <h3><a href="https://github.com/subhasishsahugit/FoodSave" target="_blank" rel="noopener noreferrer">FoodSave</a></h3>
+            <p class="project-kind">Food-spoilage estimate &amp; redistribution</p>
+          </div>
+          <p class="status">Prototype · Jan 2026–present</p>
+        </header>
+        <dl class="project-facts">
+          <div><dt>Stack</dt><dd>Python · Flask REST API · SQLite · React · Vite · Tailwind CSS · scikit-learn</dd></div>
+          <div><dt>Problem</dt><dd>Food donors and NGOs need a shared workflow to list surplus food and coordinate claims before it spoils.</dd></div>
+          <div><dt>Built</dt><dd>The current runnable app under <code>hybrid_app/</code> serves a React/Vite interface and Flask API, stores records in SQLite, and estimates remaining safe hours with a Random Forest model.</dd></div>
+          <div><dt>Verified outcome</dt><dd>The model uses temperature, time since preparation, food category, storage, and packaging. This is a prototype estimate, not a food-safety certification.</dd></div>
+        </dl>
+        <p class="source-links"><a href="https://github.com/subhasishsahugit/FoodSave" target="_blank" rel="noopener noreferrer">Source repository</a><a href="https://subhasishsahugit.github.io/FoodSave/" target="_blank" rel="noopener noreferrer">Live frontend</a></p>
+      </article>
+
+      <article class="project" data-category="iot">
+        <header class="project-header">
+          <p class="project-index">03</p>
+          <div>
+            <h3><a href="https://github.com/subhasishsahugit/diploma-Iot" target="_blank" rel="noopener noreferrer">Automated Smart Irrigation System</a></h3>
+            <p class="project-kind">Hardware / software lab project</p>
+          </div>
+          <p class="status">Lab · 2023–2024</p>
+        </header>
+        <dl class="project-facts">
+          <div><dt>Stack</dt><dd>Arduino C++ · microcontroller · digital soil-moisture input · relay · I²C LCD</dd></div>
+          <div><dt>Problem</dt><dd>A small lab prototype needed to switch a water pump in response to a soil-moisture sensor signal.</dd></div>
+          <div><dt>Built</dt><dd>The sketch reads a digital sensor input, toggles a relay output, and displays the sensor state and motor state on a 16×2 I²C LCD.</dd></div>
+          <div><dt>Verified outcome</dt><dd>The loop refreshes the display and control state every 400 ms. No measured water- or energy-savings result is claimed.</dd></div>
+        </dl>
+        <p class="source-links"><a href="https://github.com/subhasishsahugit/diploma-Iot" target="_blank" rel="noopener noreferrer">Source repository</a><a href="https://subhasishsahugit.github.io/diploma-Iot/" target="_blank" rel="noopener noreferrer">Live page</a></p>
+      </article>
+
+      <article class="project" data-category="web">
+        <header class="project-header">
+          <p class="project-index">04</p>
+          <div>
+            <h3><a href="https://github.com/subhasishsahugit/Elearning" target="_blank" rel="noopener noreferrer">Educational Resource Portal (SEMICOLON)</a></h3>
+            <p class="project-kind">Web engineering / diploma major project</p>
+          </div>
+          <p class="status">Shipped · 2023–2024</p>
+        </header>
+        <dl class="project-facts">
+          <div><dt>Stack</dt><dd>HTML5 · CSS / SCSS · JavaScript · Bootstrap · GitHub Pages</dd></div>
+          <div><dt>Problem</dt><dd>Course material for multiple diploma branches needed a browsable, mobile-friendly web portal.</dd></div>
+          <div><dt>Built</dt><dd>A multi-page site with branch and semester course pages, navigation, and responsive layouts.</dd></div>
+          <div><dt>Verified outcome</dt><dd>The source repository and GitHub Pages site are public. The repository README does not substantiate simulated session or uptime figures.</dd></div>
+        </dl>
+        <p class="source-links"><a href="https://github.com/subhasishsahugit/Elearning" target="_blank" rel="noopener noreferrer">Source repository</a><a href="https://subhasishsahugit.github.io/Elearning/" target="_blank" rel="noopener noreferrer">Live site</a></p>
+      </article>
+
+      <article class="project" data-category="data">
+        <header class="project-header">
+          <p class="project-index">05</p>
+          <div>
+            <h3><a href="https://github.com/subhasishsahugit/AI_ML" target="_blank" rel="noopener noreferrer">AI_ML</a></h3>
+            <p class="project-kind">Notebook experiments</p>
+          </div>
+          <p class="status">Ongoing · year not listed</p>
+        </header>
+        <dl class="project-facts">
+          <div><dt>Stack</dt><dd>Jupyter Notebook · Python</dd></div>
+          <div><dt>Problem</dt><dd>A public notebook collection for trying out machine-learning and AI tools.</dd></div>
+          <div><dt>Built</dt><dd>The repository contains notebooks and demos, including ComfyUI, audio, and model-inference experiments.</dd></div>
+          <div><dt>Verified outcome</dt><dd>Presented as exploratory work; no production fraud-detection system or operating metrics are claimed.</dd></div>
+        </dl>
+        <p class="source-links"><a href="https://github.com/subhasishsahugit/AI_ML" target="_blank" rel="noopener noreferrer">Source repository</a></p>
+      </article>
+
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <div class="section-head">
+        <p class="section-index">02 / Experience</p>
+        <h2 id="experience-heading">Work history</h2>
+      </div>
+      <article class="record">
+        <header class="record-header">
+          <h3>Data Analytics Intern <span>— IBM SkillsBuild × CSRBOX</span></h3>
+          <p class="date">Jun 2025 – Aug 2025 · Remote</p>
+        </header>
+        <p class="record-note">Project-integrated learning internship · 6 weeks</p>
+        <ul>
+          <li>Used Python and Pandas, NumPy, Matplotlib, and Jupyter Notebooks for dataset cleaning, preprocessing, exploratory analysis, and visualization.</li>
+          <li>Prepared visual diagnostic reports to support structured data reviews.</li>
+        </ul>
+      </article>
+      <article class="record">
+        <header class="record-header">
+          <h3>Freelance Data &amp; QA Validation Specialist (AI/NLP) <span>— DesiCrew Solutions Private Limited</span></h3>
+          <p class="date">Sep 2024 – Jan 2025 · Remote</p>
+        </header>
+        <ul>
+          <li>Curated and annotated 100+ hours of native Odia (Ganjami dialect) conversational audio for ASR and NLP pipelines.</li>
+          <li>Turned reviewed audio into structured JSON transcripts and ran multi-tier quality checks against a 99%+ accuracy benchmark.</li>
+        </ul>
+      </article>
+      <article class="record">
+        <header class="record-header">
+          <h3>Frontend Web Development Intern <span>— IBM SkillsBuild × CSRBOX</span></h3>
+          <p class="date">Jun 2024 – Aug 2024 · Remote</p>
+        </header>
+        <p class="record-note">Project-integrated learning internship · 6 weeks</p>
+        <ul>
+          <li>Built responsive interfaces with HTML5, CSS3, and JavaScript.</li>
+          <li>Practiced layout fundamentals, Chrome DevTools debugging, and project documentation.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="section" id="education" aria-labelledby="education-heading">
+      <div class="section-head">
+        <p class="section-index">03 / Education</p>
+        <h2 id="education-heading">Education</h2>
+      </div>
+      <div class="ledger">
+        <article class="education-row">
+          <h3>B.Tech — Computer Science &amp; Engineering</h3>
+          <p><a href="https://nist.edu/" target="_blank" rel="noopener noreferrer">NIST University</a> · Berhampur, Odisha</p>
+          <p class="date">Aug 2024 – May 2027 · Expected</p>
+          <p class="score">8.22 / 10.0 CGPA</p>
+        </article>
+        <article class="education-row">
+          <h3>Diploma — Computer Science &amp; Engineering (12th Equivalent)</h3>
+          <p>UCPES (SCTE &amp; VT), Odisha</p>
+          <p class="date">2021 – 2024</p>
+          <p class="score">81.65% · First Class with Honours</p>
+        </article>
+        <article class="education-row">
+          <h3>High School Certificate (10th / HSC)</h3>
+          <p>BSE Odisha</p>
+          <p class="date">2011 – 2021</p>
+          <p class="score">80.33% · Grade A2</p>
+        </article>
+      </div>
+      <div class="coursework">
+        <h3>Coursework</h3>
+        <p>Data Structures &amp; Algorithms · Object-Oriented Programming · DBMS / SQL · Operating Systems · Computer Networks (CCNA coursework) · Computer Organization &amp; Architecture</p>
+      </div>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="section-head">
+        <p class="section-index">04 / Technical stack</p>
+        <h2 id="skills-heading">Tools &amp; topics</h2>
+      </div>
+      <dl class="skill-list">
+        <div><dt>Languages</dt><dd>Python · Java · SQL · C / Embedded C · JavaScript · HTML5 · CSS3 / SCSS · Shell / PowerShell</dd></div>
+        <div><dt>Backend &amp; web</dt><dd>Flask · REST APIs · React · Vite · Tailwind CSS · Bootstrap</dd></div>
+        <div><dt>Data &amp; AI</dt><dd>Pandas · NumPy · Matplotlib · scikit-learn · Jupyter · JSON · Prompt engineering · Data cleaning · QA validation · Unstructured data curation</dd></div>
+        <div><dt>Tools</dt><dd>Git · GitHub · GitHub Pages · Linux / Bash · Chrome DevTools · VS Code · Docker basics · Google Antigravity (agy)</dd></div>
+        <div><dt>Systems &amp; QA</dt><dd>DSA · OOP · RDBMS · Operating Systems · Computer Networks (CCNA) · Exploratory and functional testing · Root-cause analysis · Hardware/software debugging</dd></div>
+      </dl>
+    </section>
+
+    <section class="section" id="certifications" aria-labelledby="certifications-heading">
+      <div class="section-head">
+        <p class="section-index">05 / Certifications</p>
+        <h2 id="certifications-heading">Training</h2>
+      </div>
+      <p><a href="https://www.credly.com/users/subhasishsahu" target="_blank" rel="noopener noreferrer">Verify badges on Credly ↗</a></p>
+      <ol class="cert-list">
+        <li><span>Data Analysis Using Python</span><span>IBM SkillsBuild · Jul 2025</span></li>
+        <li><span>Big Data 101</span><span>IBM SkillsBuild · Jul 2025</span></li>
+        <li><span>Data Fundamentals</span><span>AI Campus Connect · Jul 2025</span></li>
+        <li><span>AI For Everyone</span><span>Coursera / DeepLearning.AI · Jul 2024</span></li>
+        <li><span>Web Development Fundamentals</span><span>IBM SkillsBuild · Jul 2024</span></li>
+        <li><span>CCNA: Enterprise Networking, Security, and Automation</span><span>Cisco Networking Academy · Nov 2023</span></li>
+        <li><span>CCNA: Introduction to Networks</span><span>Cisco Networking Academy · May 2023</span></li>
+        <li><span>Introduction to Cybersecurity</span><span>Cisco Networking Academy · Date not listed</span></li>
+        <li><span>Computer Hardware &amp; Maintenance</span><span>Cisco Networking Academy · May 2024</span></li>
+        <li><span>IT Essentials</span><span>Cisco Networking Academy · May 2022</span></li>
+      </ol>
+    </section>
+
+    <section class="section" id="notes" aria-labelledby="notes-heading">
+      <div class="section-head">
+        <p class="section-index">06 / Engineering notes</p>
+        <h2 id="notes-heading">Notes &amp; case studies</h2>
+      </div>
+      <details class="note">
+        <summary>01 · Verifying a Windows package bootstrap</summary>
+        <p>The updater pins the Chocolatey MSI SHA-256 from the Microsoft winget manifest, checks the downloaded file with SHA-256 and Authenticode, and only then invokes <code>msiexec</code>. Its verify-only mode performs the checks without installing.</p>
+        <p><a href="https://github.com/subhasishsahugit/windows-app-updater/blob/main/install-choco.ps1" target="_blank" rel="noopener noreferrer">Read the implementation</a></p>
+      </details>
+      <details class="note">
+        <summary>02 · Structuring dialect audio for ASR</summary>
+        <p>The DesiCrew work covered review of native Odia (Ganjami) conversational audio, JSON transcript preparation, and multi-tier QA. The reported work covers 100+ audio hours and a 99%+ accuracy benchmark.</p>
+      </details>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="section-head">
+        <p class="section-index">07 / Contact</p>
+        <h2 id="contact-heading">Contact</h2>
+      </div>
+      <p>Available for Jan–Jun 2027 internships and May 2027+ graduate roles in Software, Data Engineering, Applied AI, QA/SDET, and Cloud/Systems.</p>
+      <p><a href="mailto:subhasissahu96@gmail.com">subhasissahu96@gmail.com</a></p>
+      <p><a href="https://github.com/subhasishsahugit" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.linkedin.com/in/subhasish-sahu" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://www.credly.com/users/subhasishsahu" target="_blank" rel="noopener noreferrer">Credly</a></p>
+      <p>Languages: Odia (Native) · Hindi (Native) · English (Professional / Fluent)</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>HTML · CSS · Vanilla JS · Last updated <time datetime="2026-12-30">December 30, 2026</time></p>
+    <p><a href="https://github.com/subhasishsahugit/subhasish-sahu" target="_blank" rel="noopener noreferrer">Source repository</a></p>
+  </footer>
+  <script src="./script.js" defer></script>
+</body>
 </html>
