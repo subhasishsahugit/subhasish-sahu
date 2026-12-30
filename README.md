@@ -1,14 +1,13 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:1a1b27,100:0d1117&amp;height=180&amp;section=header&amp;text=Subhasish%20Sahu&amp;fontSize=42&amp;fontColor=58a6ff&amp;fontAlignY=38&amp;desc=B.Tech%20CSE%20Student%20%282027%29%20%E2%80%A2%20Backend%2C%20Data%20%26%20Applied%20AI&amp;descSize=16&amp;descColor=8b949e&amp;descAlignY=62&amp;animation=fadeIn" alt="Subhasish Sahu Header" width="100%" />
+  <h1>Subhasish Sahu</h1>
+  <p><strong>B.Tech CSE Student (2027)</strong> • Backend, Data &amp; Applied AI</p>
   <br />
-  <a href="https://subhasishsahugit.github.io/subhasish-sahu/"><img src="https://img.shields.io/badge/Portfolio-Live-4285F4?style=for-the-badge&amp;logo=google-chrome&amp;logoColor=white" alt="Portfolio" /></a>
+  <a href="https://subhasishsahugit.github.io/subhasish-sahu/"><img src="https://img.shields.io/badge/Portfolio-Live-4285F4?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/subhasish-sahu/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/subhasishsahugit"><img src="https://img.shields.io/badge/GitHub-subhasishsahugit-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
   <a href="https://www.credly.com/users/subhasishsahu"><img src="https://img.shields.io/badge/Credly-Badges-FF6B00?style=for-the-badge&amp;logo=credly&amp;logoColor=white" alt="Credly" /></a>
   <a href="mailto:subhasissahu96@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
 </div>
-
-# Subhasish Sahu
 
 ---
 
@@ -125,6 +124,5 @@ Final-year **Computer Science & Engineering** student at **[NIST University](htt
 
 ---
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:1a1b27,100:0d1117&amp;height=100&amp;section=footer" alt="Footer" width="100%" />
   <p><em>Last updated: December 30, 2026</em></p>
 </div>
