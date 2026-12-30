@@ -8,10 +8,6 @@
   <a href="mailto:subhasissahu96@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
 </div>
 
-<!-- When your latest 1-page PDF resume is uploaded, move this inside the div above and replace YOUR_NEW_PDF_LINK:
-<a href="YOUR_NEW_PDF_LINK"><img src="https://img.shields.io/badge/Resume-View_PDF-238636?style=for-the-badge" alt="Resume" /></a>
--->
-
 ---
 
 ## About Me
@@ -126,7 +122,6 @@ Final-year **Computer Science & Engineering** student at **[NIST University](htt
 `Odia (Native)` · `Hindi (Native)` · `English (Professional Proficiency)`
 
 ---
-
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:1a1b27,100:0d1117&amp;height=100&amp;section=footer" alt="Footer" width="100%" />
   <p><em>Last updated: December 30, 2026</em></p>
