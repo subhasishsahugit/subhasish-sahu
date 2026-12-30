@@ -8,6 +8,8 @@
   <a href="mailto:subhasissahu96@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
 </div>
 
+# Subhasish Sahu
+
 ---
 
 ## About Me
